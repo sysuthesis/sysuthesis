@@ -18,19 +18,22 @@
 | 本地 Docker | 在[最新正式版](https://github.com/sysuthesis/thesis/releases/latest)的 Assets 下下载 **Source code (zip)**，解压后按[快速开始](https://github.com/sysuthesis/thesis#快速开始)编译 |
 | 本地 TeX Live | [下载 CTAN 格式发行包](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-general.zip)，按[安装说明](https://github.com/sysuthesis/thesis/blob/main/docs/distribution.md)配置依赖。此包尚未提交 CTAN |
 
-[下载入门手册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-manual.pdf) · 下方九份论文示例随最新正式版更新。
+### 使用手册与排版练习册
 
-### 排版练习册
+[**v1.3.0-beta.5 预发布版**](https://github.com/sysuthesis/thesis/releases/tag/v1.3.0-beta.5) 将模板说明和动手练习分成两册。初学 LaTeX 可以先读练习册第 1 章，准备交稿时再用手册第 8 章逐项核对。
 
-[Beta.4 练习册 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.4/sysuthesis-workbook.pdf) · [正式版练习册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/guide.pdf) · [编译说明](https://github.com/sysuthesis/thesis#排版练习册)
+| 下载 Beta.5 PDF | 适合做什么 |
+| --- | --- |
+| [使用手册（42 页）](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.5/sysuthesis-manual.pdf) | 设置学位、封面与摘要，调整图表目录、符号说明表和缩略语表。第 6 章用同一段正文对比三种参考文献样式，附录提供安装与排错说明。 |
+| [排版练习册（38 页）](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.5/sysuthesis-workbook.pdf) | 对照源码和排印效果，练习三线表、跨页表、公式、证明和算法。第 6 章展示 12 种图表，第 7 章展示 20 条常用文献示例。 |
 
-[Beta.4 使用手册](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.4/sysuthesis-manual.pdf)的第 10 章对比三种文献样式。配套练习册 `sysuthesis-workbook.pdf` 展示 20 条常用文献示例。正式版仍使用 `guide.pdf`。
+[练习册源码](https://github.com/sysuthesis/thesis/blob/v1.3.0-beta.5/example/workbook.tex) · [可独立修改的图表](https://github.com/sysuthesis/thesis/tree/v1.3.0-beta.5/example/charts) · [编译说明](https://github.com/sysuthesis/thesis/blob/v1.3.0-beta.5/README.md#排版练习册)
 
-对照[练习册源码](https://github.com/sysuthesis/thesis/blob/main/example/workbook.tex)学习三线表、跨页续表、公式与证明、算法、代码和文献引用。第 5 章提供[可独立修改的图表源码](https://github.com/sysuthesis/thesis/tree/main/example/charts)，包括折线图、饼图、流程图、决策树、箱线图和甘特图等。
+**正式版下载**　[使用手册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-manual.pdf) · [排版练习册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/guide.pdf)
 
 ### 论文示例下载
 
-三种学位围绕校园自习室的同一组模拟数据，逐步展示从观测记录到研究结论的写法。
+以下九份 PDF 随最新正式版更新。三种学位围绕校园自习室的同一组模拟数据，逐步展示从观测记录到研究结论的写法。
 
 | 学位 | 示例重点 | 盲审版 | 电子提交版 | 双面印刷版 |
 | --- | --- | --- | --- | --- |
