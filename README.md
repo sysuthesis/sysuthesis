@@ -6,13 +6,23 @@
 
 本科、硕士和博士论文共用一套模板。写一份正文，用 Docker 分别生成盲审版、电子提交版和双面印刷版。
 
-**[下载 v1.0.0 源码](https://github.com/sysuthesis/thesis/archive/refs/tags/v1.0.0.zip)** · [快速开始](https://github.com/sysuthesis/thesis#快速开始) · [格式规范对照](https://github.com/sysuthesis/thesis/blob/main/docs/requirements.md) · [正式版与全部示例](https://github.com/sysuthesis/thesis/releases/tag/v1.0.0)
+**[最新正式版与源码](https://github.com/sysuthesis/thesis/releases/latest)** · [快速开始](https://github.com/sysuthesis/thesis#快速开始) · [中文使用手册](https://github.com/sysuthesis/thesis/blob/main/docs/guide.md) · [格式规范对照](https://github.com/sysuthesis/thesis/blob/main/docs/requirements.md)
 
-| 学位 | 盲审版 | 电子提交版 | 双面印刷版 |
-| --- | --- | --- | --- |
-| 本科 | [8 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/bachelor-blind.pdf) | [12 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/bachelor-electronic.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/bachelor-print.pdf) |
-| 硕士 | [8 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/master-blind.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/master-electronic.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/master-print.pdf) |
-| 博士 | [8 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/doctor-blind.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/doctor-electronic.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/doctor-print.pdf) |
+开始写作时，在最新正式版页面的 **Assets** 下选择 **Source code (zip)**。下方 PDF 链接始终指向最新正式版。
+
+### [下载排版练习册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/guide.pdf)
+
+对照[练习册源码](https://github.com/sysuthesis/thesis/blob/main/example/guide.tex)学习三线表、跨页续表、公式与证明、算法、代码和文献引用。第 5 章提供[可独立修改的图表源码](https://github.com/sysuthesis/thesis/tree/main/example/charts)，包括折线图、饼图、流程图、决策树、箱线图和甘特图等。
+
+### 论文示例下载
+
+三种学位围绕校园自习室的同一组模拟数据，逐步展示从观测记录到研究结论的写法。
+
+| 学位 | 示例重点 | 盲审版 | 电子提交版 | 双面印刷版 |
+| --- | --- | --- | --- | --- |
+| 本科 | 多日观测与工作日、周末对比 | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/bachelor-blind.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/bachelor-electronic.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/bachelor-print.pdf) |
+| 硕士 | 分层加权与敏感性分析 | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/master-blind.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/master-electronic.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/master-print.pdf) |
+| 博士 | 缺失数据的上下界推导与反例 | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/doctor-blind.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/doctor-electronic.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/doctor-print.pdf) |
 
 本项目由校友社区维护，提供非官方模板。请按所在学院当届通知核对格式、匿名范围和签字要求。
 
