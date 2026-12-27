@@ -18,11 +18,15 @@
 | 本地 Docker | 在[最新正式版](https://github.com/sysuthesis/thesis/releases/latest)的 Assets 下下载 **Source code (zip)**，解压后按[快速开始](https://github.com/sysuthesis/thesis#快速开始)编译 |
 | 本地 TeX Live | [下载 CTAN 格式发行包](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-general.zip)，按[安装说明](https://github.com/sysuthesis/thesis/blob/main/docs/distribution.md)配置依赖。此包尚未提交 CTAN |
 
-[下载入门手册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-manual.pdf) · 以下示例和练习册均随最新正式版更新。
+[下载入门手册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-manual.pdf) · 下方九份论文示例随最新正式版更新。
 
-### [下载排版练习册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/guide.pdf)
+### 排版练习册
 
-对照[练习册源码](https://github.com/sysuthesis/thesis/blob/main/example/guide.tex)学习三线表、跨页续表、公式与证明、算法、代码和文献引用。第 5 章提供[可独立修改的图表源码](https://github.com/sysuthesis/thesis/tree/main/example/charts)，包括折线图、饼图、流程图、决策树、箱线图和甘特图等。
+[Beta.4 练习册 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.4/sysuthesis-workbook.pdf) · [正式版练习册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/guide.pdf) · [编译说明](https://github.com/sysuthesis/thesis#排版练习册)
+
+[Beta.4 使用手册](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.4/sysuthesis-manual.pdf)的第 10 章对比三种文献样式。配套练习册 `sysuthesis-workbook.pdf` 展示 20 条常用文献示例。正式版仍使用 `guide.pdf`。
+
+对照[练习册源码](https://github.com/sysuthesis/thesis/blob/main/example/workbook.tex)学习三线表、跨页续表、公式与证明、算法、代码和文献引用。第 5 章提供[可独立修改的图表源码](https://github.com/sysuthesis/thesis/tree/main/example/charts)，包括折线图、饼图、流程图、决策树、箱线图和甘特图等。
 
 ### 论文示例下载
 
