@@ -4,11 +4,21 @@
 
 ## 首选模板 · [SYSUThesis 本硕博通用版](https://github.com/sysuthesis/thesis)
 
-本科、硕士和博士论文共用一套模板。写一份正文，用 Docker 分别生成盲审版、电子提交版和双面印刷版。
+本科、硕士和博士论文共用一套模板。一份正文可生成盲审版、电子提交版和双面印刷版。参考文献默认采用 GB/T 7714—2025 顺序编码制，可按学院要求切换到 2015 版或 2025 著者－出版年制。
 
 **[最新正式版与源码](https://github.com/sysuthesis/thesis/releases/latest)** · [快速开始](https://github.com/sysuthesis/thesis#快速开始) · [中文使用手册](https://github.com/sysuthesis/thesis/blob/main/docs/guide.md) · [格式规范对照](https://github.com/sysuthesis/thesis/blob/main/docs/requirements.md)
 
-开始写作时，在最新正式版页面的 **Assets** 下选择 **Source code (zip)**。下方 PDF 链接始终指向最新正式版。
+[跟做一次完整修改](https://github.com/sysuthesis/thesis/blob/main/docs/guide.md#跟做一次完整修改) · [问题反馈与建议](https://github.com/sysuthesis/thesis/issues/new/choose) · [参与贡献](https://github.com/sysuthesis/thesis/blob/main/CONTRIBUTING.md)
+
+### 开始写作
+
+| 编译环境 | 从最新正式版开始 |
+| --- | --- |
+| Overleaf / TeXPage | [下载在线项目 ZIP](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-online.zip) 并导入新项目，用 XeLaTeX 编译 `main.tex`。也可[直接导入 Overleaf](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fgithub.com%2Fsysuthesis%2Fthesis%2Freleases%2Flatest%2Fdownload%2Fsysuthesis-online.zip) |
+| 本地 Docker | 在[最新正式版](https://github.com/sysuthesis/thesis/releases/latest)的 Assets 下下载 **Source code (zip)**，解压后按[快速开始](https://github.com/sysuthesis/thesis#快速开始)编译 |
+| 本地 TeX Live | [下载 CTAN 格式发行包](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-general.zip)，按[安装说明](https://github.com/sysuthesis/thesis/blob/main/docs/distribution.md)配置依赖。此包尚未提交 CTAN |
+
+[下载入门手册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-manual.pdf) · 以下示例和练习册均随最新正式版更新。
 
 ### [下载排版练习册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/guide.pdf)
 
