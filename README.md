@@ -1,12 +1,22 @@
 ![中山大学 SYSUThesis](assets/banner-b8.png)
 
-# 中山大学学位论文 LaTeX 模板合集
+# 中山大学学位论文 LaTeX 模板
 
-这里收录了中山大学本科、硕士、博士和 MBA 论文的非官方模板。选用前，请核对所在学院当年的论文格式要求。
+## 首选模板 · [SYSUThesis 本硕博通用版](https://github.com/sysuthesis/thesis)
 
-本项目的主要维护者是中山大学 MBA 2012 级校友，目前旅居加拿大。
+本科、硕士和博士论文共用一套模板。写一份正文，用 Docker 分别生成盲审版、电子提交版和双面印刷版。
 
-## 按用途选择模板
+**[下载 v1.0.0 源码](https://github.com/sysuthesis/thesis/archive/refs/tags/v1.0.0.zip)** · [快速开始](https://github.com/sysuthesis/thesis#快速开始) · [格式规范对照](https://github.com/sysuthesis/thesis/blob/main/docs/requirements.md) · [正式版与全部示例](https://github.com/sysuthesis/thesis/releases/tag/v1.0.0)
+
+| 学位 | 盲审版 | 电子提交版 | 双面印刷版 |
+| --- | --- | --- | --- |
+| 本科 | [8 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/bachelor-blind.pdf) | [12 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/bachelor-electronic.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/bachelor-print.pdf) |
+| 硕士 | [8 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/master-blind.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/master-electronic.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/master-print.pdf) |
+| 博士 | [8 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/doctor-blind.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/doctor-electronic.pdf) | [23 页 PDF](https://github.com/sysuthesis/thesis/releases/download/v1.0.0/doctor-print.pdf) |
+
+本项目由校友社区维护，提供非官方模板。请按所在学院当届通知核对格式、匿名范围和签字要求。
+
+## MBA 与其他模板
 
 | 写作需求 | 模板 | 从哪里开始 |
 | --- | --- | --- |
@@ -22,3 +32,5 @@
 | 早期模板与版本沿革 | [WideLee 历史档案](https://github.com/sysuthesis/sysuthesis-widelee) | 查阅 2011 年 Weishi、QHN 和 Alex 版本 |
 
 各模板独立维护。请在选定仓库中查阅编译步骤、上游来源和许可说明。
+
+本项目的主要维护者是中山大学 MBA 2012 级校友，目前旅居加拿大。
