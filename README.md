@@ -2,44 +2,36 @@
 
 # 中山大学学位论文 LaTeX 模板
 
-## 首选模板 · [SYSUThesis 本硕博通用版](https://github.com/sysuthesis/thesis)
+## 首选模板 · [SYSUThesis 本硕博通用版](https://github.com/sysuthesis/sysuthesis-general)
 
-本科、硕士和博士论文共用一套模板。一份正文可生成盲审版、电子提交版和双面印刷版。参考文献默认采用 GB/T 7714—2025 顺序编码制，可按学院要求切换到 2015 版或 2025 著者－出版年制。
+本科、硕士和博士论文共用一份正文，可分别生成盲审稿、电子稿和双面印刷稿。本科默认采用 GB/T 7714—2015 顺序编码制，硕士和博士默认采用 2025 顺序编码制。院系另有要求时可切换样式。
 
-**[最新正式版与源码](https://github.com/sysuthesis/thesis/releases/latest)** · [快速开始](https://github.com/sysuthesis/thesis#快速开始) · [中文使用手册](https://github.com/sysuthesis/thesis/blob/main/docs/guide.md) · [格式规范对照](https://github.com/sysuthesis/thesis/blob/main/docs/requirements.md)
-
-[跟做一次完整修改](https://github.com/sysuthesis/thesis/blob/main/docs/guide.md#跟做一次完整修改) · [问题反馈与建议](https://github.com/sysuthesis/thesis/issues/new/choose) · [参与贡献](https://github.com/sysuthesis/thesis/blob/main/CONTRIBUTING.md)
+[快速开始](https://github.com/sysuthesis/sysuthesis-general#快速开始) · [中文写作指南](https://github.com/sysuthesis/sysuthesis-general/blob/main/docs/guide.md) · [格式规范对照](https://github.com/sysuthesis/sysuthesis-general/blob/main/docs/requirements.md) · [问题反馈](https://github.com/sysuthesis/sysuthesis-general/issues/new/choose) · [参与贡献](https://github.com/sysuthesis/sysuthesis-general/blob/main/CONTRIBUTING.md)
 
 ### 开始写作
 
-| 编译环境 | 从最新正式版开始 |
-| --- | --- |
-| Overleaf / TeXPage | [下载在线项目 ZIP](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-online.zip) 并导入新项目，用 XeLaTeX 编译 `main.tex`。也可[直接导入 Overleaf](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fgithub.com%2Fsysuthesis%2Fthesis%2Freleases%2Flatest%2Fdownload%2Fsysuthesis-online.zip) |
-| 本地 Docker | 在[最新正式版](https://github.com/sysuthesis/thesis/releases/latest)的 Assets 下下载 **Source code (zip)**，解压后按[快速开始](https://github.com/sysuthesis/thesis#快速开始)编译 |
-| 本地 TeX Live | [下载 CTAN 格式发行包](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-general.zip)，按[安装说明](https://github.com/sysuthesis/thesis/blob/main/docs/distribution.md)配置依赖。此包尚未提交 CTAN |
+- **本地编译**　[下载仓库源码](https://github.com/sysuthesis/sysuthesis-general/archive/refs/heads/main.zip)，解压后在项目根目录运行 `./build-docker master blind`，打开 `build/master-blind.pdf`。需要先安装并启动 Docker。
+- **Overleaf 或 TeXPage**　在[发行页](https://github.com/sysuthesis/sysuthesis-general/releases)选择含 `sysuthesis-online.zip` 的版本，把写作包直接导入在线编辑器，用 XeLaTeX 编译 `main.tex`。如果还没有附件，请先用 `git clone https://github.com/sysuthesis/sysuthesis-general.git` 克隆仓库，再按[本地打包说明](https://github.com/sysuthesis/sysuthesis-general/blob/main/docs/distribution.md#维护与验证)生成写作包。仓库源码 ZIP 和写作包的入口不同。
+- **本地 TeX Live 或 MacTeX**　参阅[安装说明](https://github.com/sysuthesis/sysuthesis-general/blob/main/docs/distribution.md#本地安装)，了解写作包与 CTAN 格式包的依赖。
 
 ### 使用手册与排版练习册
 
-[**v1.3.0-beta.5 预发布版**](https://github.com/sysuthesis/thesis/releases/tag/v1.3.0-beta.5) 将模板说明和动手练习分成两册。初学 LaTeX 可以先读练习册第 1 章，准备交稿时再用手册第 8 章逐项核对。
-
-| 下载 Beta.5 PDF | 适合做什么 |
+| 阅读内容 | 入口 |
 | --- | --- |
-| [使用手册（42 页）](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.5/sysuthesis-manual.pdf) | 设置学位、封面与摘要，调整图表目录、符号说明表和缩略语表。第 6 章用同一段正文对比三种参考文献样式，附录提供安装与排错说明。 |
-| [排版练习册（38 页）](https://github.com/sysuthesis/thesis/releases/download/v1.3.0-beta.5/sysuthesis-workbook.pdf) | 对照源码和排印效果，练习三线表、跨页表、公式、证明和算法。第 6 章展示 12 种图表，第 7 章展示 20 条常用文献示例。 |
+| 使用手册 · 项目设置、前置页、文献样式、盲审与签字页 | [手册源码](https://github.com/sysuthesis/sysuthesis-general/tree/main/packaging/manual) · [跟做一次完整修改](https://github.com/sysuthesis/sysuthesis-general/blob/main/docs/guide.md#跟做一次完整修改) |
+| 排版练习册 · LaTeX 入门、公式、代码、12 种图表与 20 条文献示例 | [练习册源码](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/workbook.tex) · [图表源码](https://github.com/sysuthesis/sysuthesis-general/tree/main/example/charts) · [编译说明](https://github.com/sysuthesis/sysuthesis-general#排版练习册) |
 
-[练习册源码](https://github.com/sysuthesis/thesis/blob/v1.3.0-beta.5/example/workbook.tex) · [可独立修改的图表](https://github.com/sysuthesis/thesis/tree/v1.3.0-beta.5/example/charts) · [编译说明](https://github.com/sysuthesis/thesis/blob/v1.3.0-beta.5/README.md#排版练习册)
+在[发行页](https://github.com/sysuthesis/sysuthesis-general/releases)展开 Assets，可按文件名查找 `sysuthesis-manual.pdf` 和 `sysuthesis-workbook.pdf`。本地运行 `./build-docker workbook` 也可生成练习册。
 
-**正式版下载**　[使用手册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/sysuthesis-manual.pdf) · [排版练习册 PDF](https://github.com/sysuthesis/thesis/releases/latest/download/guide.pdf)
+### 论文示例
 
-### 论文示例下载
+三种学位围绕校园自习室的同一组模拟数据，逐步展示从观测记录到研究结论的写法。下表链接打开各版本的编译入口。运行 `./build-docker` 可一次生成九份 PDF。
 
-以下九份 PDF 随最新正式版更新。三种学位围绕校园自习室的同一组模拟数据，逐步展示从观测记录到研究结论的写法。
-
-| 学位 | 示例重点 | 盲审版 | 电子提交版 | 双面印刷版 |
+| 学位 | 示例重点 | 盲审稿 | 电子稿 | 印刷稿 |
 | --- | --- | --- | --- | --- |
-| 本科 | 多日观测与工作日、周末对比 | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/bachelor-blind.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/bachelor-electronic.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/bachelor-print.pdf) |
-| 硕士 | 分层加权与敏感性分析 | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/master-blind.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/master-electronic.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/master-print.pdf) |
-| 博士 | 缺失数据的上下界推导与反例 | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/doctor-blind.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/doctor-electronic.pdf) | [PDF](https://github.com/sysuthesis/thesis/releases/latest/download/doctor-print.pdf) |
+| 本科 | 多日观测与工作日、周末对比 | [blind](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/bachelor-blind.tex) | [electronic](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/bachelor-electronic.tex) | [print](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/bachelor-print.tex) |
+| 硕士 | 分层加权与敏感性分析 | [blind](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/master-blind.tex) | [electronic](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/master-electronic.tex) | [print](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/master-print.tex) |
+| 博士 | 缺失数据的上下界推导与反例 | [blind](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/doctor-blind.tex) | [electronic](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/doctor-electronic.tex) | [print](https://github.com/sysuthesis/sysuthesis-general/blob/main/example/doctor-print.tex) |
 
 本项目由校友社区维护，提供非官方模板。请按所在学院当届通知核对格式、匿名范围和签字要求。
 
